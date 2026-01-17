@@ -1,0 +1,32 @@
+###
+GET http://localhost:3000/api/treatmentrecord
+
+### 
+GET http://localhost:3000/api/treatmentrecord/2
+
+###
+POST http://localhost:3000/api/treatmentrecord
+Content-Type: application/json
+
+{
+  "Date": "2026-01-16",
+  "Notes": "Initial treatment",
+  "Cost": "1200",
+  "DoctorName": "Dr. Somchai"
+}
+
+###
+PUT http://localhost:3000/api/treatmentrecord/4
+Content-Type: application/json
+
+{
+  "Date": "2026-01-17",
+  "Notes": "Updated follow-up treatment",
+  "Cost": "1500",
+  "DoctorName": "Dr. Ananda"
+}
+
+###
+DELETE http://localhost:3000/api/treatmentrecord/4
+
+###
